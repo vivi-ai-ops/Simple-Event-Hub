@@ -1,8 +1,7 @@
 
 Event Hub is a simple, browser‑based event manager that lets users create, view, edit, and delete events. All data is stored locally in the browser using localStorage, so events stay saved even after refreshing the page. The app includes image uploads, category selection, and a clean card‑based layout for browsing events.
 
-Features
-📝 Add New Events
+
 Users can create events by entering:
 - Event name
 - Date
@@ -14,7 +13,7 @@ Users can create events by entering:
 -Each event card includes a heart button that toggles a “favorited” state. Favorites persist in localStorage.
 - Edit loads the event back into the form for updating
 - Delete removes the event from the page and from localStorage
-- 
+
 All events are saved in localStorage, including:
 - Text fields
 - Price
