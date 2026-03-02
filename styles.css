@@ -1,0 +1,192 @@
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background:#f6f7fb;
+    color:#111;
+    margin: 0;
+    padding: 24px;
+}
+
+/* center page content so header and form align */
+.page-inner {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.cards-grid{
+    max-width: 1200px;
+    margin:0 auto;
+}
+#event-list {
+    display: grid;
+    gap: 32px;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    padding: 16px; /* Added padding inside each card */
+}
+.card {
+    background: #fff;
+    border-radius: 14px;
+    position: relative;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+}
+.card .media{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display:block
+}
+.card .event-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+}
+
+.badge{
+    background: #0b1220;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 6px 10px;
+    border-radius: 999px;
+    position: absolute;
+    top: 12px;
+    left: 12px;
+}
+.heart{
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 36px;
+    height: 36px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow:0 1px 4px rgba(2,6,23,0.08);  ;
+    transition: background 0.3s;
+}
+
+.card-title{
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+
+}
+.description { 
+    margin: 8px 0 0; 
+    color:#374151; 
+    font-size:14px; 
+}
+.meta{
+    font-size: 14px;
+    color: #6b7280;
+    margin: 0 0 16px 0;
+    display:flex;
+    gap:12px;
+    align-items: center;
+}
+.price{
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 10px;
+    color: #111
+    
+}
+
+/* Card action and button spacing */
+.card-actions {
+    margin-top: 12px;
+    display: flex;
+    gap: 10px;
+}
+.card-actions button,
+.card .heart {
+    padding: 8px 10px;
+    border-radius: 8px;
+}
+
+/* Form submit button spacing */
+#add-event button {
+    margin-top: 10px;
+    padding: 10px 14px;
+}
+
+/* Two-column layout: events + sidebar form */
+/* Centered form area above the cards */
+.form-area {
+    max-width: 900px;
+    margin: 18px auto;
+    display: flex;
+    justify-content: left;
+    padding: 0 12px;
+}
+
+/* Make the form itself narrower so cards appear centered below */
+#event-form form {
+    width: 100%;
+    max-width: 420px;
+    display: grid;
+    gap: 10px;
+}
+
+/* Center the card grid and limit its width */
+#events, .cards-grid {
+    width: 100%;
+}
+#event-list {
+    display: grid;
+    gap: 32px;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    max-width: 920px;
+    margin: 20px auto 60px;
+}
+
+@media (max-width: 900px) {
+    #event-list {
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        padding: 0 12px;
+    }
+}
+
+#add-event {
+display: grid;
+gap: 10px;
+grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+align-items: start;
+}
+#add-event input,
+#add-event textarea,
+#add-event select,
+#add-event button {
+width: 100%;
+box-sizing: border-box;
+}
+
+#add-event textarea {
+grid-column: 1 / -1; /* span all columns so it appears on its own row */
+resize: vertical;
+min-height: 72px;
+}
+
+.upload-btn {
+  padding: 8px 14px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.upload-btn:hover {
+  background: #0056b3;
+}
+

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-inner">
+    <header>
+        <h1>Event Hub</h1>
+        <p>Create and Manage Your Events</p>
+    </header>
+    <main>
+            <div class="form-area">
+                <section id="event-form">
+                    <h2>Add New Event</h2>
+                    <form id="add-event">
+                        <input type="text" id="event-name" placeholder="Event Name" required>
+                        <input type="date" id="event-date" required>
+                        <input type="text" id="event-location" placeholder="Location" required>
+                        <select id="event-category" required>
+    <!-- <option value="" disabled selected>Select Category</option>
+    <option value="Sports">Sports</option>
+    <option value="Music">Music</option>
+    <option value="Education">Education</option>
+    <option value="Volunteering">Volunteering</option>
+    <option value="Policy Discussion">Policy Discussion</option>
+    <option value="Other">Other</option> -->
+</select>
+
+                        <input type="file" id="event-image" accept="image/*" style="display:none;">
+                        <button type="button" id="upload-btn">Upload Image</button>
+                        <img id="image-preview" style="width:200px; display:none;">
+                        <input type="number" id="event-price" placeholder="Price" min="0" step="0.01">
+                        <textarea id="event-description" placeholder="Short description" rows="3"></textarea>
+                        <button type="submit">Add Event</button>
+                    </form>
+                </section>
+            </div>
+
+            <section id="events" class="cards-grid" aria-label="Event listings">
+                <div id="event-list"></div>
+            </section>
+        </main>
+  </div>
+    <script src="script.js"></script>
+</body>
+</html>
