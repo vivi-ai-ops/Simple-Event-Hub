@@ -31,8 +31,6 @@ All events are saved in localStorage, including:
 - Uploaded image
 Events reload automatically when the page opens.
 
-How It Works
-Event Creation
 When the form is submitted:
 - The app builds an event object
 - Converts the uploaded image to Base64
